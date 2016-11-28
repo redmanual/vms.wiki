@@ -1,8 +1,44 @@
 Welcome to the vms wiki!
+
+0.修改机器名和用户名
+***
+
 1.第一步就是更新源
+* http://mirrors.aliyun.com/repo/ubuntu1404-lts.list
+* /etc/apt/sources.list
+
+1. su
+1. cd /etc/apt
+1. wget http://mirrors.163.com/.help/sources.list.lucid
+1. mv sources.list sources.list.backup
+1. mv sources.list.lucid sources.list
+1. apt-get update
+1. apt-get dist-upgrade
+
+***
+
 2.安装git
+apt-get install git
+不要配置git config --local user.name user.email
+***
+
 3.安装nvm，安装node6.9.1，更新npm源，安装n
+https://github.com/creationix/nvm.git
+nvm install 6.9.1 lts
+~/.npmrc registry = https://registry.npm.taobao.org
+npm install -g n
+sudo n 6.9.1
+***
+
 4.处理全局的权限问题
+chmod  -R 777 vagrant: d
+***
+
 5.安装fis3，webpack，grunt，gulp，以及各种软件
+npm i -g ...
+***
+
 6.配置开机自起fis3，配置fis3的调试目录到.debug目录下
+***
+
 7...

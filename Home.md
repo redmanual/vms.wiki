@@ -39,6 +39,15 @@ npm i -g ...
 ***
 
 6.配置开机自起fis3，配置fis3的调试目录到.debug目录下
+#!/bin/sh
+if [ ! -d "/vagrant/debug/.fis3-tmp/www" ]; then
+  mkdir -p /vagrant/debug/.fis3-tmp/www
+fi
+if [ ! -f "/vagrant/debug/.fis3-tmp/www/server.log" ]; then
+  touch /vagrant/debug/.fis3-tmp/www/server.log
+fi
+sudo fis3 server start -p 80 --root /vagrant/debug/.fis3-tmp/www
+
 ***
 
 7...

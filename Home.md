@@ -51,3 +51,5 @@ sudo fis3 server start -p 80 --root /vagrant/debug/.fis3-tmp/www
 ***
 
 7...
+ 安装docker 共享文件夹bug
+vagrant plugin install vagrant-vbguest

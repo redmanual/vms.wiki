@@ -77,3 +77,13 @@ registry = https://registry.npm.taobao.org
 
 11...提交版本
 docker commit -a="wanghongxin" -m="add fis3 gulp grunt webpack git cnpm n" node html/div:fis3
+
+
+12...同步仓库
+  $ sudo docker login --username=farfalla@aliyun.com registry.cn-hangzhou.aliyuncs.com
+  $ sudo docker tag [ImageId] registry.cn-hangzhou.aliyuncs.com/html/div:[镜像版本号]
+  $ sudo docker push registry.cn-hangzhou.aliyuncs.com/html/div:[镜像版本号]
+
+
+13...拉取版本
+$ sudo docker pull registry.cn-hangzhou.aliyuncs.com/html/div:[镜像版本号]

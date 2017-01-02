@@ -74,3 +74,6 @@ sudo service docker restart
 编辑 ~/.npmrc 加入下面内容
 
 registry = https://registry.npm.taobao.org
+
+11...提交版本
+docker commit -a="wanghongxin" -m="add fis3 gulp grunt webpack git cnpm n" node html/div:fis3

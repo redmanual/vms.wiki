@@ -90,3 +90,6 @@ $ sudo docker pull registry.cn-hangzhou.aliyuncs.com/html/div:[镜像版本号]
 
 14...登录仓库
 sudo docker login --username=@aliyun.com registry.cn-hangzhou.aliyuncs.com
+
+15...本地访问页面
+docker run --name some-nginx -d -p 8080:80 some-content-nginx

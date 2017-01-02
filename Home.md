@@ -69,3 +69,8 @@ echo "DOCKER_OPTS=\"\$DOCKER_OPTS --registry-mirror=https://byx416zv.mirror.aliy
 
 sudo service docker restart
 
+
+10...更新npm源
+编辑 ~/.npmrc 加入下面内容
+
+registry = https://registry.npm.taobao.org

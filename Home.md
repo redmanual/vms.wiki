@@ -87,3 +87,6 @@ docker commit -a="wanghongxin" -m="add fis3 gulp grunt webpack git cnpm n" node 
 
 13...拉取版本
 $ sudo docker pull registry.cn-hangzhou.aliyuncs.com/html/div:[镜像版本号]
+
+14...登录仓库
+sudo docker login --username=@aliyun.com registry.cn-hangzhou.aliyuncs.com

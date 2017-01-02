@@ -54,12 +54,18 @@ sudo fis3 server start -p 80 --root /vagrant/debug/.fis3-tmp/www
  安装docker 共享文件夹bug
 vagrant plugin install vagrant-vbguest
 
-8. sudo groupadd docker
+8...
+ sudo groupadd docker
 sudo gpasswd -a ${USER} docker
 sudo service docker restart
-9.安装docker
+
+
+9...安装docker
+
+
 curl -sSL http://acs-public-mirror.oss-cn-hangzhou.aliyuncs.com/docker-engine/internet | sh -
 
 echo "DOCKER_OPTS=\"\$DOCKER_OPTS --registry-mirror=https://byx416zv.mirror.aliyuncs.com\"" | sudo tee -a /etc/default/docker
+
 sudo service docker restart
 
